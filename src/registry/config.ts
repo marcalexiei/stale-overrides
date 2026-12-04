@@ -246,7 +246,7 @@ export async function loadRegistryConfig(project: Project, env: Env): Promise<Re
 
   return {
     npmrc,
-    targetFor(name) {
+    targetFor(name): RegistryTarget {
       if (envRegistry !== undefined) {
         const url = assertUrl(envRegistry);
         return { url, authorization: npmrcAuthorization(url, npmrc) };
