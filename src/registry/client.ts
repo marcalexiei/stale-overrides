@@ -178,7 +178,7 @@ export function createRegistry(
   };
 
   return {
-    async packument(name) {
+    async packument(name): Promise<Packument> {
       let cached = cache.get(name);
       if (cached === undefined) {
         cached = load(name);
