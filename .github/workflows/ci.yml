@@ -81,12 +81,10 @@ jobs:
       - name: Install Dependencies
         uses: marcalexiei/github-actions/setup-node-and-pnpm@2c28f768b03ce332a96804ae076f15c84f239684 # v4.0.2
 
-      - name: Typecheck
-        run: pnpm run typecheck
-
       - name: Format
         run: pnpm run format:check
 
+      # Also the type check: `typeCheck` is on, and covers every file `pnpm run typecheck` does.
       - name: Lint
         run: pnpm run lint
 
