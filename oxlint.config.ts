@@ -13,6 +13,10 @@ export default defineConfig({
 
   ignorePatterns: ['dist/**', 'tests/fixtures/**'],
 
+  options: {
+    typeCheck: true,
+  },
+
   rules: {
     // The YAML, TOML and lockfile readers walk text by index.
     'no-plusplus': 'off',
