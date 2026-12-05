@@ -14,8 +14,7 @@ export default defineConfig({
   ignorePatterns: ['dist/**', 'tests/fixtures/**'],
 
   options: {
-    reportUnusedDisableDirectives: 'error',
-    typeAware: true,
+    typeCheck: true,
   },
 
   rules: {
