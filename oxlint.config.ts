@@ -61,13 +61,6 @@ export default defineConfig({
       },
     },
     {
-      // Running the built entry point is all the bin shim does.
-      files: ['bin.js'],
-      rules: {
-        'import/no-unassigned-import': 'off',
-      },
-    },
-    {
       // The CLI reports to the terminal and says how it ended with an exit code.
       files: ['src/cli.ts'],
       rules: {
