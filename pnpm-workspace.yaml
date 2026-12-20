@@ -9,8 +9,7 @@ allowBuilds:
 minimumReleaseAge: 4320
 # The cooling-off period buys nothing against our own packages.
 minimumReleaseAgeExclude:
-  - '@marcalexiei/oxfmt-config'
-  - '@marcalexiei/oxlint-config'
+  - '@marcalexiei/*'
 
 # Reject a version with weaker publish trust evidence than an earlier one.
 trustPolicy: no-downgrade

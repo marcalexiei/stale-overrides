@@ -26,9 +26,6 @@ export default defineConfig({
     // The regexes are short and read their groups right away.
     'prefer-named-capture-group': 'off',
 
-    // A module exports next to what it defines, so its shape reads top to bottom.
-    'import/exports-last': 'off',
-
     // `--verify` runs one install at a time, and the readers consume files in order.
     'no-await-in-loop': 'off',
 
@@ -58,13 +55,6 @@ export default defineConfig({
         ...vitestConfig.rules,
         // A file-level hook applies to every suite in the file; one wrapping `describe` only adds a level.
         'vitest/require-top-level-describe': 'off',
-      },
-    },
-    {
-      // Running the built entry point is all the bin shim does.
-      files: ['bin.js'],
-      rules: {
-        'import/no-unassigned-import': 'off',
       },
     },
     {
