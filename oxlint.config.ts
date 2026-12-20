@@ -26,9 +26,6 @@ export default defineConfig({
     // The regexes are short and read their groups right away.
     'prefer-named-capture-group': 'off',
 
-    // A module exports next to what it defines, so its shape reads top to bottom.
-    'import/exports-last': 'off',
-
     // `--verify` runs one install at a time, and the readers consume files in order.
     'no-await-in-loop': 'off',
 
