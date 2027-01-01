@@ -51,7 +51,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Dependencies
-        uses: marcalexiei/github-actions/setup-node-and-pnpm@202034e58f261f22076013cc79dac8aa57546b57 # v5.0.0
+        uses: marcalexiei/github-actions/setup-node-and-pnpm@f19f1e45598d20d762f7b3f1d2df341989616897 # v5.2.0
         with:
           node-version: ${{ matrix.node }}
 
@@ -79,7 +79,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Dependencies
-        uses: marcalexiei/github-actions/setup-node-and-pnpm@202034e58f261f22076013cc79dac8aa57546b57 # v5.0.0
+        uses: marcalexiei/github-actions/setup-node-and-pnpm@f19f1e45598d20d762f7b3f1d2df341989616897 # v5.2.0
 
       - name: Format
         run: pnpm run format:check
